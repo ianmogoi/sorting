@@ -7,7 +7,7 @@ print("Unordered list : ", marks)
 
 i = 0
 
-while i < len(marks):
+while i < len(marks)-1:
     j = i
     while j < len(marks):
         if marks[j] < marks[i]:
