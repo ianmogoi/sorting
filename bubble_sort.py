@@ -7,8 +7,6 @@ while n > 0:
     n -= 1
     for i in range(n):
         if marks[i+1] < marks[i]:
-            substitute = marks[i]
-            marks[i] = marks[i+1]
-            marks[i+1] = substitute
+            marks[i+1], marks[i] = marks[i], marks[i+1]
 
 print("Ordered list : ", marks)
