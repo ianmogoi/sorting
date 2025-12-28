@@ -8,12 +8,10 @@ print("Unordered list : ", marks)
 i = 0
 
 while i < len(marks)-1:
-    j = i
+    j = i + 1
     while j < len(marks):
         if marks[j] < marks[i]:
-            substitute = marks[i]
-            marks[i] = marks[j]
-            marks[j] = substitute 
+            marks[i], marks[j] = marks[j], marks[i]
         j += 1
     i += 1
 
